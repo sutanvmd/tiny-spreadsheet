@@ -1,4 +1,4 @@
-# https://make.fun/bounty/tiny-spreadsheet-01-run-20261201
-![](https://make.fun/badge/tiny-spreadsheet-01-run-20261201.svg)
-![](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/sutanvmd/tiny-spreadsheet/rank.svg)
-![](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/sutanvmd/tiny-spreadsheet/reward.svg)
+https://make.fun/bounty/tiny-spreadsheet-01-run-20261201
+![stars](https://img.shields.io/github/stars/sutanvmd/tiny-spreadsheet)
+![forks](https://img.shields.io/github/forks/sutanvmd/tiny-spreadsheet)
+![issues](https://img.shields.io/github/issues/sutanvmd/tiny-spreadsheet)
